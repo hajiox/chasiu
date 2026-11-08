@@ -438,7 +438,7 @@ export default function ChashuLandingPage() {
           {/* Retort Products */}
           <div className="mb-16">
             <h3 className="text-2xl font-bold text-center mb-8 text-yellow-600">レトルトチャーシュー</h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
               <Card className="overflow-hidden bg-white border-gray-200 shadow-md">
                 <div className="relative aspect-square">
                   <Image
@@ -455,7 +455,7 @@ export default function ChashuLandingPage() {
                     <li>・自宅で二郎系を楽しみたい方にピッタリのガッツリ系商品。</li>
                     <li>・常温保存可能で、まとめ買い＆ストックにも便利。</li>
                   </ul>
-                  <p className="text-2xl font-bold text-amber-600">2,990円（税・送料込）</p>
+                  <p className="text-2xl font-bold text-amber-600">3,240円（税・送料込）</p>
                 </CardContent>
               </Card>
 
@@ -478,6 +478,34 @@ export default function ChashuLandingPage() {
                     <li>・おつまみやおかずの一品としても気軽に使える"日常＋ちょっと贅沢"アイテム。</li>
                   </ul>
                   <p className="text-2xl font-bold text-amber-600">2,390円（税・送料込）</p>
+                </CardContent>
+              </Card>
+
+              <Card className="overflow-hidden bg-white border-gray-200 shadow-md">
+                <div className="relative aspect-square">
+                  <Image
+                    src="/images/kiriotoshi-600g.jpg"
+                    alt="レトルト切り落としチャーシュー600g"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <CardContent className="p-6">
+                  <h4 className="text-xl font-bold mb-3 text-gray-900">
+                    レトルトチャーシュー切り落とし600g（100g×6袋）
+                  </h4>
+                  <ul className="text-sm text-gray-700 space-y-2 mb-4">
+                    <li>・100g×6袋の小分け包装で、使いたい分だけ開けられて便利。</li>
+                    <li>・特製たれ付き。ラーメン、丼、炒飯の具材にそのまま使えます。</li>
+                    <li>・常温保存できるので、まとめ買い＆ストックにも最適。</li>
+                  </ul>
+                  <p className="text-2xl font-bold text-amber-600">2,950円（税・送料込）</p>
+                  <a
+                    href="https://kiriotoshi.aizubrandhall-lp.com/"
+                    className="inline-block mt-3 text-sm font-medium text-amber-700 underline underline-offset-4 hover:text-amber-800"
+                  >
+                    切り落としチャーシューの詳細はこちら
+                  </a>
                 </CardContent>
               </Card>
             </div>
