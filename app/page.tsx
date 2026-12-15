@@ -5,6 +5,21 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 
+function OfficialProductLink({ href, label }: { href: string; label: string }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-shop-position="purchase"
+      className="flex flex-col items-center justify-center gap-1 rounded-xl bg-[#00634c] px-4 py-4 text-center text-white shadow-sm transition-colors hover:bg-[#004d3b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00634c]"
+    >
+      <span className="text-lg font-bold">公式オンラインショップ <span aria-hidden="true">↗</span></span>
+      <span className="text-sm">{label}</span>
+    </a>
+  )
+}
+
 export default function ChashuLandingPage() {
   const scrollToSection = (sectionId: string) => {
     document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" })
@@ -716,11 +731,24 @@ export default function ChashuLandingPage() {
       {/* Purchase Section */}
       <section id="purchase" className="py-8 md:py-16 bg-gray-50">
         <div className="container mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12 text-gray-900">ご購入はこちらから</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-center mb-3 text-gray-900">ご購入はこちらから</h2>
+          <p className="mb-8 text-center text-sm text-gray-700 md:mb-12">
+            公式オンラインショップの価格は、各商品ページでご確認ください。
+          </p>
 
           {/* Frozen Chashu Purchase Section */}
           <div className="mb-12 md:mb-16">
             <h3 className="text-2xl md:text-2xl font-bold text-center mb-6 md:mb-8 text-blue-600">冷凍チャーシュー</h3>
+            <div className="mx-auto mb-6 grid max-w-3xl gap-3 sm:grid-cols-2">
+              <OfficialProductLink
+                href="https://www.aizubrandhall.com/view/item/000000000276"
+                label="カット済み 700g（送料込み）"
+              />
+              <OfficialProductLink
+                href="https://www.aizubrandhall.com/view/item/000000000277"
+                label="訳あり 800g・200g×4個（送料込み）"
+              />
+            </div>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6 max-w-6xl mx-auto">
               {/* Yahoo Shopping */}
               <div className="bg-pink-100 p-4 md:p-6 rounded-lg border border-pink-200">
@@ -807,6 +835,20 @@ export default function ChashuLandingPage() {
             <h3 className="text-2xl md:text-2xl font-bold text-center mb-6 md:mb-8 text-yellow-600">
               レトルトチャーシュー
             </h3>
+            <div className="mx-auto mb-6 grid max-w-6xl gap-3 lg:grid-cols-3">
+              <OfficialProductLink
+                href="https://www.aizubrandhall.com/view/item/000000000080"
+                label="極厚カット 600g・8枚（送料別）"
+              />
+              <OfficialProductLink
+                href="https://www.aizubrandhall.com/view/item/000000000081"
+                label="中厚切り 380g・11～18枚（送料別）"
+              />
+              <OfficialProductLink
+                href="https://www.aizubrandhall.com/view/item/000000000006"
+                label="切り落とし 100g×6袋（送料別）"
+              />
+            </div>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6 max-w-6xl mx-auto">
               {/* Yahoo Shopping */}
               <div className="bg-pink-100 p-4 md:p-6 rounded-lg border border-pink-200">
@@ -886,6 +928,13 @@ export default function ChashuLandingPage() {
                 </div>
               </div>
             </div>
+          </div>
+
+          <div className="mx-auto mb-10 max-w-xl">
+            <OfficialProductLink
+              href="https://www.aizubrandhall.com/view/item/000000000082"
+              label="チャーシュー専用だれ 80cc×3個（送料別）"
+            />
           </div>
 
           <div className="text-center mb-8">
