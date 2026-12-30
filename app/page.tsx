@@ -5,6 +5,16 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 
+function RevisedPrice({ amount }: { amount: string }) {
+  return (
+    <p className="font-bold text-amber-800">
+      <span className="block text-sm">2027年出荷分の改定後価格</span>
+      <span className="text-2xl">{amount}</span>
+      <span className="text-base">（税・送料込）</span>
+    </p>
+  )
+}
+
 function OfficialProductLink({ href, label }: { href: string; label: string }) {
   return (
     <a
@@ -71,27 +81,27 @@ export default function ChashuLandingPage() {
         "二郎系ラーメンにピッタリ！厚切りで食べ応えがあり、常温保存できるのも便利。個包装で扱いやすいのも良いです。",
       rating: 5,
       source: "楽天",
-      product: "レトルト極厚カット650g",
+      product: "極厚カット（旧規格）",
     },
     {
       comment:
         "少し味が薄めに感じましたが、ラーメンにのせるとバランスが良くなります。家で豪快に楽しめるチャーシューです。",
       rating: 4,
       source: "楽天",
-      product: "レトルト極厚カット650g",
+      product: "極厚カット（旧規格）",
     },
     {
       comment:
         "インスタントラーメンが一気に豪華になります。枚数も多くて使いやすく、非常食としても常備しておきたいです。",
       rating: 5,
       source: "楽天",
-      product: "レトルト中厚スライス400g",
+      product: "中厚スライス（旧規格）",
     },
     {
       comment: "常温保存できるので保存食に便利。味もしっかりしていて、ご飯のおかずやおつまみにも最適でした。",
       rating: 5,
       source: "楽天",
-      product: "レトルト中厚スライス400g",
+      product: "中厚スライス（旧規格）",
     },
   ]
 
@@ -130,36 +140,16 @@ export default function ChashuLandingPage() {
       {/* Main Copy Section */}
       <section className="py-6 md:py-12 lg:py-16 bg-gray-50">
         <div className="container mx-auto px-3 md:px-6 text-center max-w-6xl">
-          <Badge className="mb-3 md:mb-4 text-xs md:text-sm lg:text-base bg-amber-600 text-white hover:bg-amber-700 px-3 py-1">
-            ラーメン屋が作る本物のチャーシュー
+          <Badge className="mb-4 bg-amber-700 text-white px-4 py-1 text-sm md:text-base">
+            2027年出荷分から
           </Badge>
-          <h1
-            className="text-xl md:text-3xl lg:text-5xl font-bold mb-4 md:mb-6 text-gray-900 leading-tight px-2"
-            style={{ wordBreak: "keep-all", lineBreak: "strict" }}
-          >
-            累計10万セット販売突破！
-            <br className="md:hidden" />
-            ご家庭で"ラーメン店の味"を
-            <br className="md:hidden" />
-            再現。
+          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-5 text-gray-900 leading-snug">
+            <span className="inline-block">すべてのチャーシューに</span>
+            <span className="inline-block text-amber-800">国産豚バラ肉を使用</span>
           </h1>
-          <div
-            className="max-w-4xl mx-auto text-sm md:text-base lg:text-lg text-gray-700 leading-relaxed space-y-3 md:space-y-4 px-2"
-            style={{ wordBreak: "keep-all", lineBreak: "strict", overflowWrap: "break-word" }}
-          >
-            <p>
-              ラーメンを自宅で作るとき、一番手に入りにくい具材は「チャーシュー」です。スーパーでも見かけますが、多くは加工肉のような食感で、本格的な味わいとは異なります。
-            </p>
-            <p>
-              本物のチャーシューは製造に手間がかかり、機械化も難しいため、大手メーカーの参入が少なく、ラーメン店の味をそのまま家庭で楽しめる商品はほとんどありません。
-            </p>
-            <p>
-              そこで当店では、長年チャーシューを作り続けてきた職人が、ラーメン屋と同じ製法で仕込んだ「ラーメン屋が作る本物のチャーシュー」を開発。
-            </p>
-            <p>これまでに累計10万セットを販売し、多くのお客様にご好評いただいています。</p>
-            <p className="font-bold text-lg md:text-xl text-amber-600">
-              ぜひこの機会に、ラーメン店さながらの本格チャーシューをご家庭でご堪能ください。送料は無料です。
-            </p>
+          <div className="max-w-3xl mx-auto text-balance [line-break:strict] text-base md:text-lg text-gray-700 leading-loose px-2">
+            <p>会津ブランド館のチャーシューは、累計10万セットを突破しました。</p>
+            <p>職人がじっくり煮込んだ豚バラ肉を、継ぎ足しの特製だれに一晩漬け込みます。熱々のスープに浮かべると、脂の甘みが一杯に広がります。</p>
           </div>
         </div>
       </section>
@@ -167,21 +157,15 @@ export default function ChashuLandingPage() {
       {/* Trust Section */}
       <section className="py-6 md:py-12 lg:py-16 bg-white">
         <div className="container mx-auto px-3 md:px-6 max-w-6xl">
-          <h2
-            className="text-xl md:text-2xl lg:text-3xl font-bold text-center mb-4 md:mb-6 lg:mb-8 text-gray-900 px-2"
-            style={{ wordBreak: "keep-all", lineBreak: "strict" }}
-          >
-            いつもありがとうございます。
-            <br className="md:hidden" />
-            沢山のお客様にご好評頂いています。
+          <h2 className="text-xl md:text-2xl lg:text-3xl font-bold text-center mb-6 text-gray-900">
+            いつもありがとうございます
           </h2>
 
-          {/* Top Row - Awards */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-6 mb-4 md:mb-6 lg:mb-8 max-w-2xl mx-auto px-2">
             <div className="relative aspect-[3/2] overflow-hidden rounded-lg">
               <Image
                 src="/images/e6-a5-bd-e5-a4-a9-e6-9c-80-e5-84-aa-e7-a7-80-e3-82-b7-e3-83-a7-e3-83-83-e3-83-97.png"
-                alt="楽天最優秀ショップ"
+                alt="楽天市場 月間優良ショップ"
                 fill
                 className="object-contain"
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -194,42 +178,6 @@ export default function ChashuLandingPage() {
                 fill
                 className="object-contain"
                 sizes="(max-width: 768px) 100vw, 50vw"
-              />
-            </div>
-          </div>
-
-          {/* Bottom Row - Rankings */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-4 max-w-4xl mx-auto px-2 mb-6 md:mb-8">
-            <div className="relative aspect-square overflow-hidden">
-              <Image
-                src="/images/e6-a5-bd-e5-a4-a9-e8-a8-b3-e3-81-82-e3-82-8a1-e4-bd-8d.jpeg"
-                alt="訳あり1位"
-                fill
-                className="object-contain"
-              />
-            </div>
-            <div className="relative aspect-square overflow-hidden">
-              <Image
-                src="/images/e6-a5-bd-e5-a4-a9-e3-83-81-e3-83-a3-e3-83-bc-e3-82-b7-e3-83-a5-e3-83-bc-e3-82-b9-e3-83-a9-e3-82-a4-e3-82-b9-ef-bc-91-e4-bd-8d.jpeg"
-                alt="カット済み1位"
-                fill
-                className="object-contain"
-              />
-            </div>
-            <div className="relative aspect-square overflow-hidden">
-              <Image
-                src="/images/e6-a5-bd-e5-a4-a9-e3-83-ac-e3-83-88-e3-83-ab-e3-83-88-e3-83-90-e3-83-a9-e3-83-81-e3-83-a3-e3-83-bc-e3-82-b7-e3-83-a5-e3-83-bc-ef-bc-91-e4-bd-8d.jpeg"
-                alt="レトルトバラ1位"
-                fill
-                className="object-contain"
-              />
-            </div>
-            <div className="relative aspect-square overflow-hidden">
-              <Image
-                src="/images/e6-a5-bd-e5-a4-a9-e3-83-ac-e3-83-88-e3-83-ab-e3-83-88buta1-e4-bd-8d.jpeg"
-                alt="レトルトBUTA1位"
-                fill
-                className="object-contain"
               />
             </div>
           </div>
@@ -318,7 +266,7 @@ export default function ChashuLandingPage() {
                   className="text-gray-700 leading-relaxed"
                   style={{ wordBreak: "keep-all", lineBreak: "strict", overflowWrap: "break-word" }}
                 >
-                  大量生産ではなく、職人が一つひとつ丁寧に仕込み。部位ごとの特性を見極め、余計な処理をせずに"豚肉そのものの美味しさ"を最大限に引き出しています。手間を惜しまないからこそ生まれる、専門店ならではの味わいです。
+                  豚バラ肉は一枚ずつ脂の入り方が違います。職人が赤身と脂身の重なりを見ながら、一つひとつ手で巻いて仕込みます。
                 </p>
               </CardContent>
             </Card>
@@ -326,81 +274,16 @@ export default function ChashuLandingPage() {
         </div>
       </section>
 
-      {/* Ingredients Section */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center mb-12 text-gray-900">世界基準で選び抜いた、上質な豚バラ肉</h2>
-
-          <div className="max-w-6xl mx-auto">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-              <div className="relative aspect-[3/2] rounded-lg overflow-hidden shadow-md">
-                <Image
-                  src="/images/e8-b1-9a-e8-88-8e-e3-81-a8-e7-94-9f-e7-94-a3-e8-80-85-ef-bc-88-e7-94-9f-e6-88-90-ef-bc-89.jpeg"
-                  alt="カナダ産豚肉の生産者と農場"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="relative aspect-[3/2] rounded-lg overflow-hidden shadow-md">
-                <Image
-                  src="/images/e3-82-b9-e3-83-9a-e3-82-a4-e3-83-b3-e8-82-89-e8-b3-aa-e3-82-a2-e3-83-bc-e3-83-88-e3-83-9c-e3-83-bc-e3-83-89-201.jpg"
-                  alt="豚バラ肉の断面"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-            </div>
-
-            <div className="text-lg text-gray-700 leading-relaxed space-y-4">
-              <p>
-                当店のチャーシューは、カナダ産チルド豚バラ肉を使用しています。赤身と脂のバランス、繊維のきめ、加熱耐性まで考慮し、チャーシューに最適な豚バラ肉を厳選しています。
-              </p>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
-                <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
-                  <h3 className="font-bold text-xl mb-3 text-gray-900">厳格な基準で管理された豚肉を使用</h3>
-                  <p className="text-gray-700">
-                    衛生管理、トレーサビリティ、品質基準を重視し、安定した品質を確保できる原料のみを採用しています。
-                  </p>
-                </div>
-
-                <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
-                  <h3 className="font-bold text-xl mb-3 text-gray-900">絶妙な赤身と脂身のバランス</h3>
-                  <p className="text-gray-700">
-                    ジューシーで旨味のある食感が特徴。加熱しても硬くなりにくく、長時間調理するチャーシューに適した特性を持っています。
-                  </p>
-                </div>
-
-                <div className="bg-gray-50 p-6 rounded-lg border border-gray-200">
-                  <h3 className="font-bold text-xl mb-3 text-gray-900">日本の飲食業界でも高評価</h3>
-                  <p className="text-gray-700">
-                    ラーメン店や専門店の現場で培われた知見をもとに、日本の調理文化に合う原料選定を行っています。
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Product Section */}
       <section id="product" className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center mb-8 text-gray-900">商品紹介</h2>
-          <p className="text-xl text-center mb-12 text-gray-700">
-            商品は大きく分けて <span className="font-bold text-amber-600">2種類</span> です。
+          <h2 className="text-2xl md:text-3xl font-bold text-center mb-5 text-gray-900">冷凍とレトルト、選べる5種類</h2>
+          <p className="text-center text-balance [line-break:strict] text-lg font-bold text-amber-800 mb-4">
+            2027年出荷分から、会津ブランド館のチャーシューはすべて国産豚バラ肉を使用します。
           </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16 max-w-4xl mx-auto">
-            <div className="text-center bg-white p-6 rounded-lg border border-gray-200 shadow-md">
-              <h3 className="text-xl font-bold mb-2 text-gray-900">クオリティ重視の方</h3>
-              <p className="text-lg text-gray-700">「冷凍チャーシュー」がおすすめ</p>
-            </div>
-            <div className="text-center bg-white p-6 rounded-lg border border-gray-200 shadow-md">
-              <h3 className="text-xl font-bold mb-2 text-gray-900">コスパ重視の方</h3>
-              <p className="text-lg text-gray-700">「レトルトチャーシュー」がおすすめ</p>
-            </div>
-          </div>
+          <p className="max-w-2xl mx-auto text-balance [line-break:strict] text-sm text-center mb-10 text-gray-700 leading-relaxed">
+            以下の5商品は、2027年出荷分の改定後価格を掲載しています。価格の切り替え時期や送料は、ショップやお届け先によって異なる場合があります。
+          </p>
 
           {/* Frozen Products */}
           <div className="mb-16">
@@ -417,14 +300,13 @@ export default function ChashuLandingPage() {
                 </div>
                 <CardContent className="p-6">
                   <h4 className="text-xl font-bold mb-3 text-gray-900">
-                    ラーメン屋が作る本物のチャーシューカット済み700g
+                    冷凍チャーシュー <span className="inline-block">スライス700g（カット済み）</span>
                   </h4>
                   <ul className="text-sm text-gray-700 space-y-2 mb-4">
-                    <li>・扱いやすいカット済み＆小分け包装で、必要な分だけ解凍してすぐ使える便利さ。</li>
-                    <li>・ラーメンのトッピングはもちろん、チャーハンや丼物にも相性抜群。</li>
-                    <li>・「普段の食卓をワンランクアップ」させる万能チャーシュー。</li>
+                    <li>・豚バラ肉を薄くスライスし、2枚ずつ個包装にしました。</li>
+                    <li>・ラーメン一杯分から、食べたい枚数だけ解凍できます。</li>
                   </ul>
-                  <p className="text-2xl font-bold text-amber-600">4,290円（税・送料込）</p>
+                  <RevisedPrice amount="4,780円" />
                 </CardContent>
               </Card>
 
@@ -438,13 +320,14 @@ export default function ChashuLandingPage() {
                   />
                 </div>
                 <CardContent className="p-6">
-                  <h4 className="text-xl font-bold mb-3 text-gray-900">ラーメン屋が作る本物のチャーシュー訳あり800g</h4>
+                  <h4 className="text-xl font-bold mb-3 text-gray-900">
+                    冷凍チャーシュー <span className="inline-block">訳あり800g（200g×4パック）</span>
+                  </h4>
                   <ul className="text-sm text-gray-700 space-y-2 mb-4">
-                    <li>・形が不揃いなだけで、味・品質は正規品と同じ。</li>
-                    <li>・200g×4パックの小分けで保存も調理もラク。</li>
-                    <li>・とにかく量を楽しみたい方におすすめ。</li>
+                    <li>・形や大きさが不揃いな豚バラチャーシューを、200gずつ冷凍しました。</li>
+                    <li>・細かな部分は炒飯に、大きな部分は丼にのせてお楽しみください。</li>
                   </ul>
-                  <p className="text-2xl font-bold text-amber-600">4,290円（税・送料込）</p>
+                  <RevisedPrice amount="4,690円" />
                 </CardContent>
               </Card>
             </div>
@@ -464,13 +347,14 @@ export default function ChashuLandingPage() {
                   />
                 </div>
                 <CardContent className="p-6">
-                  <h4 className="text-xl font-bold mb-3 text-gray-900">レトルトチャーシュー極厚カット600g（8枚）</h4>
+                  <h4 className="text-xl font-bold mb-3 text-gray-900">
+                    レトルトチャーシュー <span className="inline-block">極厚カット600g（8枚）</span>
+                  </h4>
                   <ul className="text-sm text-gray-700 space-y-2 mb-4">
-                    <li>・厚切りで豪快、まさに「ラーメン二郎」を思わせる存在感。</li>
-                    <li>・自宅で二郎系を楽しみたい方にピッタリのガッツリ系商品。</li>
-                    <li>・常温保存可能で、まとめ買い＆ストックにも便利。</li>
+                    <li>・豚バラ肉の赤身と脂身を一緒に味わえる、食べ応えのある厚切りです。</li>
+                    <li>・太麺や野菜をたっぷり盛ったラーメンに。個包装で常温保存できます。</li>
                   </ul>
-                  <p className="text-2xl font-bold text-amber-600">3,240円（税・送料込）</p>
+                  <RevisedPrice amount="3,480円" />
                 </CardContent>
               </Card>
 
@@ -485,14 +369,13 @@ export default function ChashuLandingPage() {
                 </div>
                 <CardContent className="p-6">
                   <h4 className="text-xl font-bold mb-3 text-gray-900">
-                    レトルトチャーシュー中厚切り380g（11枚-18枚）
+                    レトルトチャーシュー <span className="inline-block">中厚切り380g（11～18枚）</span>
                   </h4>
                   <ul className="text-sm text-gray-700 space-y-2 mb-4">
-                    <li>・肩肉を中厚スライスにした食べやすいタイプ。</li>
-                    <li>・インスタントラーメンやカップ麺に一枚のせるだけで、驚くほどリッチな一杯に。</li>
-                    <li>・おつまみやおかずの一品としても気軽に使える"日常＋ちょっと贅沢"アイテム。</li>
+                    <li>・豚バラ肉を食べやすい厚さにスライス。1枚ずつ個包装にしました。</li>
+                    <li>・いつもの中華そばに一枚。常温で保存できるので、手軽なおつまみにも。</li>
                   </ul>
-                  <p className="text-2xl font-bold text-amber-600">2,390円（税・送料込）</p>
+                  <RevisedPrice amount="2,590円" />
                 </CardContent>
               </Card>
 
@@ -507,14 +390,13 @@ export default function ChashuLandingPage() {
                 </div>
                 <CardContent className="p-6">
                   <h4 className="text-xl font-bold mb-3 text-gray-900">
-                    レトルトチャーシュー切り落とし600g（100g×6袋）
+                    レトルトチャーシュー <span className="inline-block">切り落とし600g（100g×6袋）</span>
                   </h4>
                   <ul className="text-sm text-gray-700 space-y-2 mb-4">
-                    <li>・100g×6袋の小分け包装で、使いたい分だけ開けられて便利。</li>
-                    <li>・特製たれ付き。ラーメン、丼、炒飯の具材にそのまま使えます。</li>
-                    <li>・常温保存できるので、まとめ買い＆ストックにも最適。</li>
+                    <li>・豚バラチャーシューの切り落としを100gずつ、常温保存できる小袋に。</li>
+                    <li>・ご飯にのせて付属の特製だれをかければ、チャーシュー丼ができあがります。</li>
                   </ul>
-                  <p className="text-2xl font-bold text-amber-600">2,950円（税・送料込）</p>
+                  <RevisedPrice amount="3,180円" />
                   <a
                     href="https://kiriotoshi.aizubrandhall-lp.com/"
                     className="inline-block mt-3 text-sm font-medium text-amber-700 underline underline-offset-4 hover:text-amber-800"
@@ -603,7 +485,7 @@ export default function ChashuLandingPage() {
         <div className="container mx-auto px-4">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-4 text-gray-900">お客様の声</h2>
           <p className="text-center text-gray-600 mb-8 md:mb-12 text-sm md:text-base px-2">
-            これらは実際のECサイトに投稿されているものを抜粋させて頂きました。ご購入の際のご参考にどうぞ
+            楽天市場に寄せられた、国産豚バラ肉への切り替え前のご感想です。旧規格の商品は現在と内容量が異なります。
           </p>
 
           <div className="space-y-4 md:space-y-6 max-w-4xl mx-auto">
@@ -650,13 +532,9 @@ export default function ChashuLandingPage() {
       <section className="py-16 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
-            <div className="relative aspect-[3/2] overflow-hidden">
-              <Image
-                src="/images/e9-80-81-e6-96-99-e7-84-a1-e6-96-99-01.jpeg"
-                alt="送料無料 全国一律"
-                fill
-                className="object-contain"
-              />
+            <div className="flex flex-col justify-center text-center text-gray-800 px-4">
+              <h2 className="text-xl md:text-2xl font-bold mb-3">送料について</h2>
+              <p>公式オンラインショップでは冷凍品は送料込み、レトルト品は送料別です。沖縄・離島への配送条件は各販売店でご確認ください。</p>
             </div>
             <div className="relative aspect-[3/2] overflow-hidden">
               <Image
@@ -732,8 +610,8 @@ export default function ChashuLandingPage() {
       <section id="purchase" className="py-8 md:py-16 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-2xl md:text-3xl font-bold text-center mb-3 text-gray-900">ご購入はこちらから</h2>
-          <p className="mb-8 text-center text-sm text-gray-700 md:mb-12">
-            公式オンラインショップの価格は、各商品ページでご確認ください。
+          <p className="max-w-2xl mx-auto mb-8 text-center text-balance font-medium text-gray-800 md:mb-12">
+            実際の販売価格と送料は各ショップの購入画面でご確認ください。
           </p>
 
           {/* Frozen Chashu Purchase Section */}

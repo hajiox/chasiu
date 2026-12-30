@@ -11,18 +11,20 @@ const notoSansJP = Noto_Sans_JP({
   display: "swap",
 })
 
+const title = "会津ブランド館のチャーシュー｜2027年出荷分から国産豚バラ肉を使用"
+const description =
+  "2027年出荷分から、会津ブランド館のチャーシューはすべて国産豚バラ肉を使用します。冷凍・レトルト全5種類の容量と2027年出荷分の改定後価格をご案内します。実際の販売価格と送料は各ショップの購入画面でご確認ください。"
+
 export const metadata: Metadata = {
-  title: "会津ブランド館 極上チャーシュー | 楽天月間優良ショップ受賞の本格派",
-  description:
-    "楽天市場月間優良ショップ受賞！会津の老舗が作る極上チャーシュー。冷凍・レトルト2種類をご用意。職人の技が光る本格的な味をご家庭で。全国配送対応。",
+  title,
+  description,
   metadataBase: new URL("https://chasieu.aizu-syokubura.com"),
   alternates: {
     canonical: "https://chasieu.aizu-syokubura.com",
   },
   openGraph: {
-    title: "会津ブランド館 極上チャーシュー | 楽天月間優良ショップ受賞",
-    description:
-      "楽天市場月間優良ショップ受賞！会津の老舗が作る極上チャーシュー。冷凍・レトルト2種類をご用意。職人の技が光る本格的な味をご家庭で。",
+    title,
+    description,
     url: "https://chasieu.aizu-syokubura.com",
     images: [
       {
@@ -41,8 +43,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@Aizu_Brand_Kan",
     creator: "@Aizu_Brand_Kan",
-    title: "会津ブランド館 極上チャーシュー | 楽天月間優良ショップ受賞",
-    description: "楽天市場月間優良ショップ受賞！会津の老舗が作る極上チャーシューをご家庭で。",
+    title,
+    description,
     images: [
       {
         url: "/ogp-image-new.jpg",
@@ -53,7 +55,7 @@ export const metadata: Metadata = {
     ],
   },
   keywords:
-    "チャーシュー,会津ブランド館,楽天月間優良ショップ,冷凍チャーシュー,レトルトチャーシュー,福島県,会津若松,本格派,職人,ラーメン具材",
+    "チャーシュー,国産豚バラ肉,会津ブランド館,楽天月間優良ショップ,冷凍チャーシュー,レトルトチャーシュー,福島県,会津若松,本格派,職人,ラーメン具材",
     generator: 'v0.app'
 }
 
