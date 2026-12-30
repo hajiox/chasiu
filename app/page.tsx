@@ -536,13 +536,10 @@ export default function ChashuLandingPage() {
               <h2 className="text-xl md:text-2xl font-bold mb-3">送料について</h2>
               <p>公式オンラインショップでは冷凍品は送料込み、レトルト品は送料別です。沖縄・離島への配送条件は各販売店でご確認ください。</p>
             </div>
-            <div className="relative aspect-[3/2] overflow-hidden">
-              <Image
-                src="/images/e5-8d-b3-e6-97-a5-e7-99-ba-e9-80-81-01.jpeg"
-                alt="即日配送"
-                fill
-                className="object-contain"
-              />
+            <div className="flex flex-col justify-center text-center text-gray-800 px-4">
+              <h2 className="text-xl md:text-2xl font-bold mb-3">通販の発送について</h2>
+              <p>休業日・年末年始を除き、通常は14時までのご注文を当日発送します。欠品やセール時には発送が遅れる場合があります。</p>
+              <p className="mt-2 font-medium">年末年始の発送予定は、各ショップの購入画面でご確認ください。</p>
             </div>
           </div>
         </div>
@@ -834,8 +831,8 @@ export default function ChashuLandingPage() {
                 <p>福島県会津若松市七日町6-15</p>
                 <p>TEL: 0242-25-1441</p>
                 <p>営業時間: 11時〜16時</p>
-                <p>定休日: 12月31日・1月1日</p>
-                <p className="text-sm text-gray-600">（年末年始はお休みさせて頂きます）</p>
+                <p>実店舗は年末年始に休業します。</p>
+                <p className="text-sm text-gray-600">通販の発送予定は各ショップの購入画面でご確認ください。</p>
               </div>
             </div>
 
